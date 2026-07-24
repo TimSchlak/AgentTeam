@@ -22,6 +22,15 @@
       "author": {
         "name": "7m.concepts GmbH"
       }
+    },
+    {
+      "name": "research-team",
+      "source": "./Teams/Recherche",
+      "description": "Recherche-Agenten-Team: Teamleiterin (Rita), Recherche (Rene), Faktencheck & Quellenprüfung (Fatima), Synthese & Report (Sven).",
+      "version": "1.0.0",
+      "author": {
+        "name": "7m.concepts GmbH"
+      }
     }
   ]
 }
