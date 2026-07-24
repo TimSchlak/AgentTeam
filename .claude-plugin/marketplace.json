@@ -1,0 +1,18 @@
+{
+  "name": "7m-teams",
+  "owner": {
+    "name": "7m.concepts GmbH",
+    "email": "info@7m-concepts.com"
+  },
+  "plugins": [
+    {
+      "name": "marketing-team",
+      "source": "./Teams/Marketing",
+      "description": "Marketing-Agenten-Team: Teamleiter (Jürgen), Recherche (Rene), LinkedIn-Redaktion (Achim) und Korrektur (Rainer & Benjamin).",
+      "version": "1.0.0",
+      "author": {
+        "name": "7m.concepts GmbH"
+      }
+    }
+  ]
+}
