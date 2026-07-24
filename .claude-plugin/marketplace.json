@@ -13,6 +13,15 @@
       "author": {
         "name": "7m.concepts GmbH"
       }
+    },
+    {
+      "name": "design-team",
+      "source": "./Teams/Design",
+      "description": "Design-Agenten-Team: Teamleiter (Dennis), Webdesign (Paul), E-Mail-/Newsletter-Design (Mara), Bild & Grafik (Jonas), Brand & Layout/QS (Sophie).",
+      "version": "1.0.0",
+      "author": {
+        "name": "7m.concepts GmbH"
+      }
     }
   ]
 }
